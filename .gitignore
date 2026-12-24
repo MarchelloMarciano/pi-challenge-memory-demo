@@ -1,0 +1,6 @@
+opencode.json
+opencode.json.bak
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
